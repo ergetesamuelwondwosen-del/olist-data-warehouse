@@ -35,10 +35,10 @@ Raw CSVs → Staging Views → Star Schema → BI Dashboard
 ## Dashboard Screenshots
 
 ### Overview Page
-![Overview](screenshots/Screenshot%202026-08-20%20135145.png)
+![Overview](screenshots/Screenshot%202026-08-20%20135129.png)
 
 ### DAX Measures Page
-![DAX Measures](screenshots/Screenshot%202026-08-20%20135129.png)
+![DAX Measures](screenshots/Screenshot%202026-08-20%20135111.png)
 
 ### Seller Detail (Drill-through)
-![Seller Detail](screenshots/Screenshot%202026-08-20%20135111.png)
+![Seller Detail](screenshots/Screenshot%202026-08-20%20135145.png)
