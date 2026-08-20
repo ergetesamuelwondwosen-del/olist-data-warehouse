@@ -32,3 +32,13 @@ Raw CSVs → Staging Views → Star Schema → BI Dashboard
 3. Set up `.env` with your database credentials
 4. Run `python load_data.py` to load raw data
 5. Run `dbt run` inside `olist_dbt/` to build models
+## Dashboard Screenshots
+
+### Overview Page
+![Overview](screenshots/overview.png)
+
+### DAX Measures Page
+![DAX Measures](screenshots/dax_measures.png)
+
+### Seller Detail (Drill-through)
+![Seller Detail](screenshots/seller_detail.png)
